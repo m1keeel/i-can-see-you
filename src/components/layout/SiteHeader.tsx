@@ -69,7 +69,7 @@ const SiteHeader = ({ lang }: SiteHeaderProps) => {
             </li>
             <li className='flex'>
               <a
-                href='https://github.com/Migueaali12/i-can-see-you'
+                href='https://github.com/m1keeel/i-can-see-you'
                 target='_blank'
                 rel='noopener noreferrer'
                 aria-label={t('nav.githubAria')}
