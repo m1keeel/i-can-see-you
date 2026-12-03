@@ -113,7 +113,7 @@ export default function MobileMenu({ lang, isOpen, onClose }: MobileMenuProps) {
 								<LanguagePicker lang={lang} />
 								<ThemeToggle lang={lang} />
 								<a
-									href='https://github.com/Migueaali12/i-can-see-you'
+									href='https://github.com/m1keeel/i-can-see-you'
 									target='_blank'
 									rel='noopener noreferrer'
 									aria-label={t("nav.githubAria")}
